@@ -77,6 +77,47 @@
         padding: 20px;
         background: #fff;
       }
+      .shots {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 24px;
+        margin-top: 24px;
+      }
+      .shot {
+        position: relative;
+        padding: 18px;
+        border-radius: 24px;
+        background: linear-gradient(160deg, #1f2937, #111827);
+        color: white;
+        min-height: 360px;
+        box-shadow: 0 20px 45px rgba(15, 23, 42, 0.45);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .shot::before {
+        content: "";
+        position: absolute;
+        inset: 18px;
+        border-radius: 18px;
+        background: linear-gradient(120deg, rgba(255, 255, 255, 0.1), transparent);
+        pointer-events: none;
+      }
+      .shot h3 {
+        margin: 0;
+        font-size: 1.15rem;
+      }
+      .shot p {
+        margin: 0;
+        font-size: 0.95rem;
+        color: rgba(255, 255, 255, 0.9);
+      }
+      .shot span {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        opacity: 0.7;
+      }
       .cta {
         margin-top: 36px;
         padding: 26px;
@@ -135,6 +176,51 @@
         </div>
         <span>Beta Preview</span>
       </header>
+
+      <section>
+        <h2>Product preview</h2>
+        <p>
+          Below are representative screens from the current Flutter beta build.
+          Reviewers can request full builds for hands-on testing at any time.
+        </p>
+        <div class="shots">
+          <figure class="shot">
+            <div>
+              <span>Home Feed</span>
+              <h3>Personalized Discovery</h3>
+              <p>
+                Hero carousel highlights RAWG-curated spotlight titles while the
+                lower shelf surfaces genre-based picks tailored by player
+                history.
+              </p>
+            </div>
+            <small>Replace with latest screenshot (iPhone 14 Pro)</small>
+          </figure>
+          <figure class="shot">
+            <div>
+              <span>Game Detail</span>
+              <h3>Deep RAWG Data</h3>
+              <p>
+                Title art, release metadata, supported platforms, trailers, and
+                outbound store links—all sourced from RAWG endpoints with proper
+                attribution.
+              </p>
+            </div>
+            <small>Replace with latest screenshot (Pixel 8)</small>
+          </figure>
+          <figure class="shot">
+            <div>
+              <span>Collections</span>
+              <h3>Editorial Shelves</h3>
+              <p>
+                Rotating playlists like “Hidden Indie Gems” and “Co-op Night”
+                keep the catalog fresh, powered by RAWG search queries.
+              </p>
+            </div>
+            <small>Replace with latest screenshot (Tablet)</small>
+          </figure>
+        </div>
+      </section>
 
       <section>
         <h2>Why we need the RAWG API</h2>
